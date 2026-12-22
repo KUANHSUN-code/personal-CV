@@ -5,7 +5,7 @@
 
 ## 線上預覽
 
-- 個人履歷網站：`[https://kuanhsun-code.github.io/](https://kuanhsun-code.github.io/personal-CV/)`
+- 個人履歷網站：`https://kuanhsun-code.github.io/personal-CV/`
 
 ## 內容概覽
 

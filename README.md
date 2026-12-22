@@ -5,7 +5,7 @@
 
 ## 線上預覽
 
-- 個人履歷網站：`https://kuanhsun-code.github.io/`（若使用自訂倉庫名稱，請改為 `https://kuanhsun-code.github.io/<倉庫名稱>/`）
+- 個人履歷網站：`[https://kuanhsun-code.github.io/](https://kuanhsun-code.github.io/personal-CV/)`
 
 ## 內容概覽
 
